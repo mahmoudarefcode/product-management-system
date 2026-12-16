@@ -29,7 +29,7 @@ A responsive Product Management System built with HTML, CSS, and JavaScript. Thi
 
 ## Live Demo
 
-Coming Soon
+[View Live Demo](https://mahmoudarefcode.github.io/product-management-system/)
 
 ## How to Run Locally
 
