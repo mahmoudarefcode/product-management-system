@@ -1,0 +1,235 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #222;
+  color: #fff;
+  font-family: system-ui, sans-serif;
+}
+
+.system {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Header */
+.head {
+  text-align: center;
+  text-transform: uppercase;
+  margin: 20px 0;
+}
+
+.head h2 {
+  margin-bottom: 5px;
+}
+
+/* All Inputs */
+input {
+  width: 100%;
+  height: 35px;
+  margin: 5px 0;
+  padding: 5px 10px;
+  outline: none;
+  border: none;
+  border-radius: 8px;
+  background: #111;
+  color: #fff;
+  font-size: 16px;
+  transition: all 0.7s ease;
+}
+
+input:focus {
+  border: 1px solid mediumpurple;
+}
+
+/* Price Inputs */
+.price {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+}
+
+.price input {
+  flex: 1;
+  max-width: 21%;
+}
+
+#total {
+  flex: 1;
+  background: tomato;
+  padding: 5px 10px;
+  min-height: 30px;
+  border-radius: 8px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+#total::before {
+  content: "total: ";
+}
+
+/* Buttons */
+
+button {
+  width: 100%;
+  min-height: 35px;
+  background: mediumpurple;
+  border: none;
+  border-radius: 8px;
+  padding: 5px 10px;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: rebeccapurple;
+  letter-spacing: 1px;
+}
+
+/* Search */
+
+#btnSearch {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+#SearchByTitle,
+#SearchByCategory {
+  width: 45%;
+}
+
+/* Table */
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 10px;
+}
+
+table {
+  width: 100%;
+  min-width: 678px;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: center;
+  padding: 10px 5px;
+  border-bottom: 1px solid #444;
+}
+
+th {
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+
+/* Delete Modal / overlay  */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+.modal-overlay.active {
+  display: flex;
+}
+
+.modal {
+  width: 90%;
+  max-width: 400px;
+  background: #333;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.modal h3 {
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.modal #showMsg1, .modal #showMsg2{
+  display: none;
+}
+.modal #showMsg1.active, .modal #showMsg2.active {
+  color: tomato;
+  margin-bottom: 25px;
+  line-height: 1.6;
+  display: block;
+}
+
+.modal-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.modal-buttons button {
+  flex: 1;
+}
+
+#cancel-delete {
+  background: #666;
+}
+
+#cancel-delete:hover {
+  background: #555;
+}
+
+#confirm-delete {
+  background: #e74c3c;
+}
+
+#confirm-delete:hover {
+  background: #c0392b;
+}
+
+
+/* Tablet and Mobile */
+@media (max-width: 768px) {
+  .system {
+    width: 95%;
+  }
+
+  .price {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .price input,
+  #total {
+    display: flex;
+    flex-direction: column;
+    min-width: 100%;
+    
+  }
+
+  #btnSearch {
+    gap: 10px;
+  }
+
+  #btnSearch button {
+    width: 50%;
+  }
+}
+
+
+
+

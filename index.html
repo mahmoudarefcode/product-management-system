@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+
+
+<head>
+  <!-- Character Encoding -->
+  <meta charset="UTF-8">
+
+  <!-- Responsive Design -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Page Description -->
+  <meta name="description" content="A responsive Product Management System built 
+  with HTML, CSS, and JavaScript. Manage products with ease using CRUD operations.">
+
+  <!-- Keywords -->
+  <meta name="keywords" content="Product Management, CRUD System, 
+  JavaScript, HTML, CSS, Inventory Management">
+
+  <!-- Author -->
+  <meta name="author" content="Mahmoud Aref">
+
+  <!-- Browser Theme Color -->
+  <meta name="theme-color" content="#222222">
+
+  <!-- Page Title -->
+  <title>Product Management System | CRUD</title>
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+  
+  <div class="system">
+    
+    
+    <div class="head">
+      <h2>system</h2>
+      <p>product management system</p>
+    </div>
+    
+    
+    
+    <div class="input">
+      <input type="text" id="title" placeholder="title"/>
+      <div class="price">
+        <input onkeyup="getTotal()" type="number" id="price" placeholder="price"/>
+        <input onkeyup="getTotal()" type="number" id="taxes" placeholder="taxes"/>
+        <input onkeyup="getTotal()" type="number" id="ads" placeholder="ads"/>
+        <input onkeyup="getTotal()" type="number" id="discount" placeholder="discount"/>
+        <small id="total">2468</small>
+      </div>
+      <input type="number" id="count" placeholder="count" />
+      <input type="text" id="category" placeholder="category" />
+      <button id="btnCreate">Create</button>
+    </div>
+    
+    
+    
+    <div class="output">
+      <input onkeyup="searchData(this.value)" type="text" id="search" placeholder="search"/>
+      <div id="btnSearch">
+        <button onclick="getSearchMode(this.id)" id="SearchByTitle">Search By Title</button>
+        <button onclick="getSearchMode(this.id)" id="SearchByCategory">Search By Category</button>
+      </div>
+    </div>
+    
+    <div id="deletAll">
+      
+    </div>
+    
+    
+    <div class="table-container">
+      <table>
+        <tr>
+          <th>ID</th>
+          <th>title</th>
+          <th>price</th>
+          <th>taxes</th>
+          <th>ads</th>
+          <th>discount</th>
+          <th>total</th>
+          <th>count</th>
+          <th>category</th>
+          <th><button id="update">update</button></th>
+          <th><button id="delet">delet</button></th>
+        </tr>
+        
+        <tbody id="tbody">
+           <!-- put here by JavaScript -->
+        </tbody>
+      </table>
+    </div>
+    
+  </div>
+  
+  
+  <div class="modal-overlay" id="delete-modal">
+
+    <div class="modal">
+      <h3>Confirm Delete</h3>
+      <p id="showMsg1">Are you sure you want to delete this product?</p>
+      <p id="showMsg2">Are you sure you want to delete All products?</p>
+
+      <div class="modal-buttons">       
+        <button id="cancel-delete">Cancel</button>
+        <button id="confirm-delete">Delete</button>       
+      </div>
+
+    </div>
+
+  </div>
+  
+  
+  
+  
+  <script src="script.js"></script>
+</body>
+
+</html>
